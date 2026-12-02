@@ -1,0 +1,22 @@
+NETFLIX DATA ANALYSIS - WEEK 1
+AUTOMATED VALIDATION REPORT
+================================
+
+Dataset records: 7998
+Dataset columns: 12
+
+Movies: 5617
+TV Shows: 2381
+
+Duplicate show_id values: 0
+Rating anomalies remaining: 0
+
+Additional corrections:
+- Three duration values moved from rating to duration.
+- Missing ratings for those records labeled Not Rated.
+- TV Show capitalization standardized.
+
+Original cleaned dataset preserved.
+Validated dataset exported separately.
+
+================================

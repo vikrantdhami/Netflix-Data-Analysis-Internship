@@ -1,0 +1,28 @@
+NETFLIX DATA ANALYSIS - WEEK 1
+DATA QUALITY SUMMARY
+==============================
+
+
+Metric                     Value
+------                     -----
+Total Records              7998
+Total Columns              12
+Movies                     5617
+TV Shows                   2381
+Duplicate IDs              0
+Rating anomalies remaining 0
+
+
+
+
+Validation results:
+- 7,998 total records
+- 12 columns
+- 5,617 Movies
+- 2,381 TV Shows
+- Zero duplicate IDs
+- Zero remaining rating anomalies
+
+Source: Netflix_Validated.csv
+
+==============================

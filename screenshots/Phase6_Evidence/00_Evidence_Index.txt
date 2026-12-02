@@ -1,0 +1,36 @@
+NETFLIX DATA ANALYSIS INTERNSHIP
+WEEK 1 - EVIDENCE INDEX
+=====================================
+
+PROJECT: Netflix Data Cleaning and Validation
+
+DATASET:
+7,998 records
+12 columns
+
+EVIDENCE FILES:
+
+01_Before_After_Corrections.txt
+Shows three examples of incorrect rating/duration placement
+and their corrections.
+
+02_Data_Quality_Summary.txt
+Shows total records, columns, Movies, TV Shows,
+duplicate IDs and remaining rating anomalies.
+
+03_Missing_Value_Audit.txt
+Shows blank-value audit across all 12 columns.
+
+04_Cleaning_Correction_Summary.txt
+Summarizes 2,384 recorded corrections.
+
+05_Full_Correction_Log.csv
+Contains individual correction records.
+
+SOURCE DATA:
+Netflix_Cleaned.csv
+
+VALIDATED DATA:
+Netflix_Validated.csv
+
+=====================================

@@ -1,0 +1,33 @@
+NETFLIX DATA ANALYSIS - WEEK 1
+MISSING VALUE AUDIT
+================================
+
+
+Column       BlankValues
+------       -----------
+show_id      0
+type         0
+title        0
+director     0
+cast         0
+country      0
+date_added   0
+release_year 0
+rating       0
+duration     0
+listed_in    0
+description  0
+
+
+
+
+Total columns audited: 12
+Total blank cells found: 0
+
+Result:
+All 12 columns contain zero blank cells
+in the validated dataset.
+
+Source: Netflix_Validated.csv
+
+================================

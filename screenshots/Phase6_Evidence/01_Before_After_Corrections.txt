@@ -1,0 +1,27 @@
+NETFLIX DATA ANALYSIS - WEEK 1
+BEFORE AND AFTER CORRECTION EVIDENCE
+=====================================
+
+The following three records had duration values incorrectly stored
+in the rating column.
+
+
+Show_ID Title                                Before_Rating Before_Duration After_Rating After_Duration
+------- -----                                ------------- --------------- ------------ --------------
+s5542   Louis C.K. 2017                      74 MIN        Unknown         Not Rated    74 min
+s5795   Louis C.K.: Hilarious                84 MIN        Unknown         Not Rated    84 min
+s5814   Louis C.K.: Live at the Comedy Store 66 MIN        Unknown         Not Rated    66 min
+
+
+
+
+Correction summary:
+1. 74 MIN moved to duration as 74 min.
+2. 84 MIN moved to duration as 84 min.
+3. 66 MIN moved to duration as 66 min.
+4. Their rating values were changed to Not Rated.
+
+Original dataset: Netflix_Cleaned.csv
+Validated dataset: Netflix_Validated.csv
+
+=====================================

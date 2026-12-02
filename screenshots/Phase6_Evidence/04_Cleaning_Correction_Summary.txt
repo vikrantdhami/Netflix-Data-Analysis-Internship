@@ -1,0 +1,21 @@
+NETFLIX DATA ANALYSIS - WEEK 1
+CLEANING CORRECTION SUMMARY
+=====================================
+
+Total correction entries: 2384
+
+Type standardization: 2381
+Duration/rating corrections: 3
+
+Three duration corrections:
+
+Show_ID Title                                Original Corrected
+------- -----                                -------- ---------
+s5542   Louis C.K. 2017                      74 MIN   74 min
+s5795   Louis C.K.: Hilarious                84 MIN   84 min
+s5814   Louis C.K.: Live at the Comedy Store 66 MIN   66 min
+
+
+
+
+=====================================
